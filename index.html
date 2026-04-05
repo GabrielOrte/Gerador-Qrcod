@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerador de QRcode</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    <script src="index.js" defer></script>
+</head>
+
+<body>
+
+    <div class="title">
+        <h1>Gerador de QRcode</h1>
+    </div>
+
+    <div class="form">
+        <textarea id="inputTexto" maxlength="256" rows="4" placeholder="Digite o texto ou link aqui..."></textarea>
+        <br>
+        <button onclick="GerarQRCode()">Gerar QRcode</button>
+        <br>
+        <div id="qrcode"></div>
+    </div>
+
+</body>
+
+</html>
